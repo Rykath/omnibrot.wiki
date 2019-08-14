@@ -18,3 +18,7 @@
   * `range: 1e-09 * 1+1j`
   * `iterations: 256` (maximum is less ~156)
   * farther zooms might also be interesting, adjusting the center is not necessary
+* Zoom at ~`-0.74+0.13j`
+  * `center: '- 0.BE5F721E.B1E00000' '+ 0.21BF57AB.53D00000'`
+  * `range: 5.13e-11 * 1+1j`
+  * `iterations:` between ~1107 and ~12812
