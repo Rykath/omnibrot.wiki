@@ -1,0 +1,9 @@
+# Ideas
+* Desired Usage: I would like to have a program with which i can discover interesting deep zooms more easily. Right now i'm measuring distances in the png file very approximately and then calculating by hand the new instructions for the picture
+  * Possible features include: Viewing png, Extracting metadata from asdf, returning position of mouse pointer/cursor (like in blender), issuing new renders directly, ...
+* Modules I can see right now:
+  * viewer + metadata + information about cursor position + ...
+  * manager (browse already rendered files, database)
+  * issue-render + modify settings (interface to other modules, e.g. import old settings, import cursor position...)
+  * direct render (again interfaces)
+* Settings could be handled similar to blender with sidebars inside the window for window/module specific settings and a different Setting module/window for general settings...
